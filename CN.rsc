@@ -892,7 +892,7 @@ add list=CN address=45.250.104.0/21
 add list=CN address=45.250.112.0/20
 add list=CN address=45.250.128.0/20
 add list=CN address=45.250.144.0/21
-add list=CN address=45.250.154.0/23
+add list=CN address=45.250.152.0/22
 add list=CN address=45.250.164.0/22
 add list=CN address=45.250.180.0/22
 add list=CN address=45.250.184.0/21
@@ -2106,7 +2106,7 @@ add list=CN address=103.221.192.0/20
 add list=CN address=103.222.0.0/20
 add list=CN address=103.222.16.0/22
 add list=CN address=103.222.24.0/21
-add list=CN address=103.222.33.0/24
+add list=CN address=103.222.32.0/23
 add list=CN address=103.222.36.0/22
 add list=CN address=103.222.40.0/21
 add list=CN address=103.222.48.0/20
@@ -5082,7 +5082,7 @@ add list=CN address=203.114.244.0/22
 add list=CN address=203.118.192.0/19
 add list=CN address=203.118.241.0/24
 add list=CN address=203.118.248.0/22
-add list=CN address=203.119.24.0/23
+add list=CN address=203.119.24.0/24
 add list=CN address=203.119.32.0/24
 add list=CN address=203.119.34.0/23
 add list=CN address=203.119.80.0/22
