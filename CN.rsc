@@ -5264,8 +5264,9 @@ add list=CN address=211.100.192.0/18
 add list=CN address=211.101.0.0/16
 add list=CN address=211.102.0.0/17
 add list=CN address=211.102.128.0/21
-add list=CN address=211.102.144.0/21
+add list=CN address=211.102.144.0/20
 add list=CN address=211.102.160.0/20
+add list=CN address=211.102.188.0/22
 add list=CN address=211.102.192.0/18
 add list=CN address=211.103.0.0/16
 add list=CN address=211.136.0.0/13
