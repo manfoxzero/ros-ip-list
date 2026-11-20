@@ -486,6 +486,7 @@ add list=CN address=43.176.0.0/12
 add list=CN address=43.192.0.0/16
 add list=CN address=43.193.0.0/18
 add list=CN address=43.193.64.0/23
+add list=CN address=43.193.80.0/20
 add list=CN address=43.194.0.0/16
 add list=CN address=43.195.0.0/20
 add list=CN address=43.196.0.0/16
