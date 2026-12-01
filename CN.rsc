@@ -2119,6 +2119,7 @@ add list=CN address=103.222.188.0/23
 add list=CN address=103.222.200.0/21
 add list=CN address=103.222.208.0/21
 add list=CN address=103.222.244.0/22
+add list=CN address=103.223.16.0/20
 add list=CN address=103.223.132.0/22
 add list=CN address=103.223.144.0/20
 add list=CN address=103.223.160.0/20
